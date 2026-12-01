@@ -34,7 +34,7 @@ def cluster_comments(comments, n_clusters=7):
 
 # ==========================================
 # TESTING BLOCK (Executes only if run directly)
-# ==========================================
+# =========================================
 if __name__ == "__main__":
     print("--- 1. Loading Data ---")
     try:
